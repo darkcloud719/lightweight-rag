@@ -1,0 +1,24 @@
+├── .python_packages
+├── .vscode
+│   ├── extensions.json
+│   ├── launch.json
+│   ├── settings.json
+│   └── tasks.json
+├── .env
+├── .funcignore
+├── .gitignore
+├── function_app.py
+├── function_app4.py
+├── function_app5.py
+├── function_app_back.py
+├── function_app_backup.py
+├── generate_tree.py
+├── host.json
+├── local.settings.json
+├── requirements.txt
+├── requirements2.txt
+├── test.py
+└── tree.txt
+
+/blobServices/default/containers/processedcontainer/
+/blobServices/default/containers/processedcontainer/
